@@ -1,0 +1,60 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "episode_id": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "step": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "board_name": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "board_size": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "current_square": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "action_dice": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "action_idx": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "reward": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "next_square": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "event": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "terminated": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "truncated": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "policy_source": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

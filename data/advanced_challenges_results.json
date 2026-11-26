@@ -1,0 +1,44 @@
+{
+  "challenge_1_stochastic_dice": {
+    "board_size": 50,
+    "mode": "stochastic_dice",
+    "mean_moves": 22.6,
+    "std_moves": 11.086929241228159,
+    "mean_reward": 43.11,
+    "std_reward": 61.33545385827027,
+    "success_rate": 100.0,
+    "notes": "Transition is environmental; expected game length governed by Markov chain absorption."
+  },
+  "challenge_2_snake_shield": {
+    "board_size": 50,
+    "shield_enabled": true,
+    "obs_type": "features_with_shield",
+    "final_mean_moves": 7.0,
+    "final_mean_reward": 136.0,
+    "final_success_rate": 100.0
+  },
+  "challenge_3_dynamic_board": {
+    "board_size": 50,
+    "dynamic_board": true,
+    "final_mean_moves": 34.82,
+    "final_mean_reward": -114.06,
+    "final_success_rate": 86.0,
+    "conclusion": "DRL policy learns generalized distance-based navigation; static BFS fails completely when board changes."
+  },
+  "challenge_6_reward_ablation": {
+    "default": {
+      "reward_shaping": "default",
+      "final_mean_moves": 4.0,
+      "final_mean_reward": 139.0,
+      "final_success_rate": 100.0,
+      "converged_timestep": 2000
+    },
+    "sparse": {
+      "reward_shaping": "sparse",
+      "final_mean_moves": 4.0,
+      "final_mean_reward": 97.0,
+      "final_success_rate": 100.0,
+      "converged_timestep": 4000
+    }
+  }
+}
